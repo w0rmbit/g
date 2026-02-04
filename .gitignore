@@ -1,0 +1,20 @@
+# Data files
+data.txt
+index.db
+users.db
+*.db
+
+# Results
+results/*.txt
+uploads/*
+!results/.gitkeep
+!uploads/.gitkeep
+
+# Logs
+*.log
+
+# Binary
+bot
+
+# Environment
+.env
